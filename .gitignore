@@ -6,15 +6,13 @@
 !/Application_submission/
 !/.gitignore
 
-# Ignore all environment files
+# Environment files
 .env
 .env.*
+!.env.example
 **/.env
 **/.env.*
-
-# Allow example environment files
-!.env.example
-**/!.env.example
+!**/.env.example
 
 # Python cache
 __pycache__/
