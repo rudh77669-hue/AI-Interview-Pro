@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>AI Interview Pro | Apply</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}"
+    >
+
+</head>
+
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="background-grid"></div>
+
+    <div class="background-glow glow-1"></div>
+    <div class="background-glow glow-2"></div>
+
+
+    <!-- Navbar -->
+    <nav class="navbar">
+
+        <div class="brand">
+
+            <div class="brand-icon">
+                AI
+            </div>
+
+            <div class="brand-name">
+                Interview<span>Pro</span>
+            </div>
+
+        </div>
+
+
+        <div class="nav-status">
+
+            <span class="status-dot"></span>
+
+            AI Recruitment System
+
+        </div>
+
+    </nav>
+
+
+    <!-- Main -->
+    <main class="page">
+
+        <!-- LEFT SIDE -->
+        <section class="hero">
+
+            <div class="hero-badge">
+
+                <span class="badge-dot"></span>
+
+                AI-POWERED RECRUITMENT
+
+            </div>
+
+
+            <h1>
+
+                Your next
+
+                <span>career move</span>
+
+                starts here.
+
+            </h1>
+
+
+            <p class="hero-description">
+
+                Submit your application and let our AI-powered
+                recruitment system analyze your skills,
+                education, experience and resume.
+
+            </p>
+
+
+            <!-- Feature Cards -->
+            <div class="feature-list">
+
+
+                <div class="feature-card">
+
+                    <div class="feature-number">
+                        01
+                    </div>
+
+                    <div class="feature-content">
+
+                        <h3>
+                            Resume Intelligence
+                        </h3>
+
+                        <p>
+                            AI evaluates your resume and generates
+                            an evidence-based score.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-number">
+                        02
+                    </div>
+
+                    <div class="feature-content">
+
+                        <h3>
+                            Smart Candidate Screening
+                        </h3>
+
+                        <p>
+                            Candidate information is automatically
+                            processed for recruitment.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-number">
+                        03
+                    </div>
+
+                    <div class="feature-content">
+
+                        <h3>
+                            AI Interview
+                        </h3>
+
+                        <p>
+                            Shortlisted candidates can continue
+                            to an intelligent AI interview.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="hero-footer">
+
+                <div class="mini-stat">
+
+                    <strong>AI</strong>
+
+                    <span>Powered</span>
+
+                </div>
+
+
+                <div class="mini-divider"></div>
+
+
+                <div class="mini-stat">
+
+                    <strong>24/7</strong>
+
+                    <span>Processing</span>
+
+                </div>
+
+
+                <div class="mini-divider"></div>
+
+
+                <div class="mini-stat">
+
+                    <strong>100%</strong>
+
+                    <span>Digital</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT SIDE -->
+        <section class="application-card">
+
+
+            <!-- Card Header -->
+            <div class="card-header">
+
+                <div>
+
+                    <div class="card-label">
+                        APPLICATION
+                    </div>
+
+                    <h2>
+                        Start your journey
+                    </h2>
+
+                    <p>
+                        Complete your candidate profile
+                    </p>
+
+                </div>
+
+
+                <div class="application-step">
+
+                    <span>
+                        01
+                    </span>
+
+                    <small>
+                        /01
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="progress-line">
+
+                <span></span>
+
+            </div>
+
+
+            <!-- FORM -->
+            <form
+                id="applicationForm"
+                enctype="multipart/form-data"
+            >
+
+
+                <!-- NAME -->
+                <div class="form-group">
+
+                    <label for="Name">
+                        Full Name
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            ◯
+                        </span>
+
+                        <input
+                            type="text"
+                            id="Name"
+                            name="Name"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- EMAIL -->
+                <div class="form-group">
+
+                    <label for="Email">
+                        Email Address
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            @
+                        </span>
+
+                        <input
+                            type="email"
+                            id="Email"
+                            name="Email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- PHONE -->
+                <div class="form-group">
+
+                    <label for="Phone">
+                        Phone Number
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            #
+                        </span>
+
+                        <input
+                            type="tel"
+                            id="Phone"
+                            name="Phone"
+                            placeholder="10 digit mobile number"
+                            pattern="[6-9][0-9]{9}"
+                            maxlength="10"
+                            autocomplete="tel"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- ROLE -->
+                <!-- <div class="form-group">
+
+                    <label for="Role">
+                        Job Role
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            ◈
+                        </span>
+
+                        <input
+                            type="text"
+                            id="Role"
+                            name="Role"
+                            placeholder="Example: AI/ML Engineer"
+                            required
+                        >
+
+                    </div>
+        
+                </div> -->
+                <div class="form-group">
+        
+                    <label for="Role">
+                        Job Role
+                    </label>
+        
+                    
+                    <div class="input-wrapper">
+                        <span class="input-icon">
+                            ◈
+                        </span>
+            
+                        <select
+                            id="Role"
+                            name="Role"
+                            required>
+                            <option value="" disabled selected>
+                                Select a job role
+                            </option>
+            
+                            <option value="AI/ML Engineer">
+                                AI/ML Engineer
+                            </option>
+            
+                            <option value="Machine Learning Engineer">
+                                Machine Learning Engineer
+                            </option>
+            
+                            <option value="Data Scientist">
+                                Data Scientist
+                            </option>
+            
+                            <option value="Data Analyst">
+                                Data Analyst
+                            </option>
+            
+                            <option value="AI Engineer">
+                                AI Engineer
+                            </option>
+            
+                            <option value="Python Developer">
+                                Python Developer
+                            </option>
+            
+                            <option value="Software Engineer">
+                                Software Engineer
+                            </option>
+            
+                            <option value="Backend Developer">
+                                Backend Developer
+                            </option>
+            
+                            <option value="Full Stack Developer">
+                                Full Stack Developer
+                            </option>
+            
+                            <option value="NLP Engineer">
+                                NLP Engineer
+                            </option>
+            
+                            <option value="Computer Vision Engineer">
+                                Computer Vision Engineer
+                            </option>
+            
+                            <option value="Generative AI Engineer">
+                                Generative AI Engineer
+                            </option>
+            
+                            <option value="Data Engineer">
+                                Data Engineer
+                            </option>
+            
+                            <option value="DevOps Engineer">
+                                DevOps Engineer
+                            </option>
+            
+                        </select>
+        
+                    </div>
+        
+                </div>
+
+
+                <!-- EDUCATION -->
+                <div class="form-group">
+
+                    <label for="Education">
+                        Education
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            ◆
+                        </span>
+
+                        <input
+                            type="text"
+                            id="Education"
+                            name="Education"
+                            placeholder="Example: B.Tech CSE AI/ML"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- RESUME -->
+                <div class="form-group">
+
+                    <label for="Resume">
+                        Resume
+                    </label>
+
+
+                    <div class="resume-upload">
+
+                        <div class="resume-icon">
+                            ↑
+                        </div>
+
+
+                        <div class="resume-content">
+                            <strong id="resume-title">
+                                Upload your resume
+                            </strong>
+                            
+                            <span id="resume-name">
+                                PDF document only
+                            </span>
+
+                        </div>
+
+
+                        <label
+                            for="Resume"
+                            class="browse-btn"
+                        >
+                            Browse
+                        </label>
+
+                        <input
+                            type="file"
+                            id="Resume"
+                            name="Resume"
+                            accept=".pdf,application/pdf"
+                            required
+                        >
+
+                    </div>
+
+
+                    <small class="file-info">
+                        Maximum file size: 10 MB
+                    </small>
+
+                </div>
+
+
+                <!-- SUBMIT -->
+                <button
+                    type="submit"
+                    id="submitButton"
+                    class="submit-button"
+                >
+
+                    <span>
+                        Submit Application
+                    </span>
+
+                    <span class="submit-arrow">
+                        →
+                    </span>
+
+                </button>
+
+
+                <!-- LOADING -->
+                <div
+                    id="loading"
+                    class="loading hidden"
+                >
+
+                    <span class="loading-spinner"></span>
+
+                    <span>
+                        Processing your application...
+                    </span>
+
+                </div>
+
+                
+                <!-- RESULT -->
+                <div
+                    id="result"
+                    class="result hidden">
+                
+                    <div class="result-icon">
+                        ✓
+                    </div>
+                
+                    <h2>
+                        Application Submitted
+                    </h2>
+
+                    <p id="resultMessage">
+                        Your application is submitted
+                        <br>
+                        successfully. We will notify you later.
+                    </p>
+                    
+                
+                </div>
+
+
+                <!-- ERROR -->
+                <div
+                    id="error"
+                    class="error hidden"
+                ></div>
+
+
+                <!-- SECURITY -->
+                <div class="security">
+
+                    <span class="security-icon">
+                        🔒
+                    </span>
+
+                    <p>
+                        Your information is encrypted and securely
+                        processed for recruitment purposes only.
+                    </p>
+
+                </div>
+
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <span>
+            AI Interview Pro
+        </span>
+
+        <span class="footer-dot">
+            •
+        </span>
+
+        <span>
+            Intelligent Recruitment Platform
+        </span>
+
+    </footer>
+
+
+    <script
+        src="{{ url_for('static', filename='script.js') }}"
+    ></script>
+
+</body>
+
+</html>

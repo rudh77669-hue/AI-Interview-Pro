@@ -1,0 +1,42 @@
+
+# Only upload selected project folders
+/*
+!/admin/
+!/student_portal/
+!/Application_submission/
+!/.gitignore
+
+# Ignore all environment files
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Allow example environment files
+!.env.example
+**/!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Private candidate information
+student_portal/downloaded_resumes/
+student_portal/interview/candidate_data/
+Application_submission/temp_resumes/
+
+# Audio and databases
+*.wav
+*.db
+*.sqlite3
+
+# Credentials and private data
+credentials.json
+conversation_history.json
+interview_report.json
+
+# IDE and backups
+.vscode/
+*.zip

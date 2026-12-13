@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        AI Interview Pro | Student Login
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='login.css') }}"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         BACKGROUND
+    ====================================================== -->
+
+    <div class="background-grid"></div>
+
+    <div class="background-glow glow-1"></div>
+
+    <div class="background-glow glow-2"></div>
+
+
+    <!-- =====================================================
+         NAVBAR
+    ====================================================== -->
+
+    <nav class="navbar">
+
+        <div class="brand">
+
+            <div class="brand-icon">
+                AI
+            </div>
+
+            <div class="brand-name">
+
+                Interview<span>Pro</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="nav-status">
+
+            <span class="status-dot"></span>
+
+            Student Portal
+
+        </div>
+
+    </nav>
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main class="login-page">
+
+
+        <!-- LEFT INFORMATION -->
+
+        <section class="login-intro">
+
+            <div class="hero-badge">
+
+                <span class="badge-dot"></span>
+
+                CANDIDATE PORTAL
+
+            </div>
+
+
+            <h1>
+
+                Your interview
+                <span>journey</span>
+                starts here.
+
+            </h1>
+
+
+            <p>
+
+                Access your recruitment dashboard,
+                view your application status and continue
+                to the next stage of your AI-powered
+                interview journey.
+
+            </p>
+
+
+            <div class="feature-list">
+
+
+                <div class="feature-card">
+
+                    <div class="feature-number">
+                        01
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Application Tracking
+                        </h3>
+
+                        <p>
+                            View your current recruitment
+                            status and application details.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-number">
+                        02
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            AI Resume Analysis
+                        </h3>
+
+                        <p>
+                            Your resume is analyzed by our
+                            AI recruitment system.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-number">
+                        03
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            AI Interview
+                        </h3>
+
+                        <p>
+                            Shortlisted candidates can
+                            continue to their AI interview.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             LOGIN CARD
+        ================================================== -->
+
+        <section class="login-card">
+
+
+            <div class="card-header">
+
+
+                <div>
+
+                    <div class="card-label">
+                        STUDENT LOGIN
+                    </div>
+
+                    <h2>
+                        Welcome back
+                    </h2>
+
+                    <p>
+                        Access your candidate dashboard
+                    </p>
+
+                </div>
+
+
+                <div class="application-step">
+
+                    <span>
+                        01
+                    </span>
+
+                    <small>
+                        /01
+                    </small>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="progress-line">
+
+                <span></span>
+
+            </div>
+
+
+            <!-- =================================================
+                 LOGIN FORM
+            ================================================== -->
+
+            <form id="loginForm">
+
+
+                <!-- APPLICATION ID -->
+
+                <div class="form-group">
+
+                    <label for="application_id">
+
+                        Application ID
+
+                    </label>
+
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            #
+                        </span>
+
+
+                        <input
+                            type="text"
+                            id="application_id"
+                            name="application_id"
+                            placeholder="Enter your Application ID"
+                            autocomplete="username"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="form-group">
+
+                    <label for="email">
+
+                        Registered Email
+
+                    </label>
+
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            @
+                        </span>
+
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your registered email"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- LOGIN BUTTON -->
+
+                <button
+                    type="submit"
+                    id="loginButton"
+                    class="submit-button"
+                >
+
+                    <span>
+                        Continue to Dashboard
+                    </span>
+
+                    <span class="submit-arrow">
+                        →
+                    </span>
+
+                </button>
+
+
+                <!-- LOADING -->
+
+                <div
+                    id="loading"
+                    class="loading hidden"
+                >
+
+                    <span
+                        class="loading-spinner"
+                    ></span>
+
+                    <span>
+                        Verifying your application...
+                    </span>
+
+                </div>
+
+
+                <!-- ERROR -->
+
+                <div
+                    id="error"
+                    class="error hidden"
+                ></div>
+
+
+            </form>
+
+
+            <!-- SECURITY -->
+
+            <div class="security">
+
+                <span class="security-icon">
+                    🔒
+                </span>
+
+                <p>
+
+                    Your credentials are securely
+                    verified through the recruitment
+                    system.
+
+                </p>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="footer">
+
+        <span>
+            AI Interview Pro
+        </span>
+
+        <span class="footer-dot">
+            •
+        </span>
+
+        <span>
+            Student Portal
+        </span>
+
+    </footer>
+
+
+    <script
+        src="{{ url_for('static', filename='login.js') }}"
+    ></script>
+
+
+</body>
+
+</html>

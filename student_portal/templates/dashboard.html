@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        AI Interview Pro | Dashboard
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='dashboard.css') }}"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- BACKGROUND -->
+
+    <div class="background-grid"></div>
+
+    <div class="background-glow glow-1"></div>
+
+    <div class="background-glow glow-2"></div>
+
+
+    <!-- =====================================================
+         NAVBAR
+    ====================================================== -->
+
+    <nav class="navbar">
+
+
+        <div class="brand">
+
+            <div class="brand-icon">
+                AI
+            </div>
+
+            <div class="brand-name">
+                Interview<span>Pro</span>
+            </div>
+
+        </div>
+
+
+        <div class="nav-right">
+
+
+            <div class="online-status">
+
+                <span class="status-dot"></span>
+
+                Candidate Portal
+
+            </div>
+
+
+            <a
+                href="/logout"
+                class="logout-button"
+            >
+                Logout
+            </a>
+
+
+        </div>
+
+
+    </nav>
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main class="dashboard">
+
+
+        <!-- WELCOME -->
+
+        <section class="welcome-section">
+
+
+            <div>
+
+                <div class="card-label">
+                    CANDIDATE DASHBOARD
+                </div>
+
+
+                <h1>
+                    Welcome back,
+                    <span id="candidateName">
+                        Candidate
+                    </span>
+                </h1>
+
+
+                <p>
+
+                    Track your recruitment progress
+                    and continue your AI interview journey.
+
+                </p>
+
+            </div>
+
+
+            <div class="application-id-box">
+
+                <span>
+                    APPLICATION ID
+                </span>
+
+                <strong id="applicationId">
+                    Loading...
+                </strong>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- =================================================
+             STATUS
+        ================================================== -->
+
+        <section class="status-card">
+
+
+            <div class="status-header">
+
+                <div>
+
+                    <span class="section-label">
+                        APPLICATION STATUS
+                    </span>
+
+                    <h2 id="applicationStatus">
+                        Loading...
+                    </h2>
+
+                </div>
+
+
+                <div
+                    class="status-badge"
+                    id="statusBadge"
+                >
+                    Checking
+                </div>
+
+            </div>
+
+
+            <div class="status-line">
+
+                <div
+                    class="status-progress"
+                    id="statusProgress"
+                ></div>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- =================================================
+             INFORMATION CARDS
+        ================================================== -->
+
+        <section class="info-grid">
+
+
+            <!-- ROLE -->
+
+            <div class="info-card">
+
+                <div class="info-icon">
+                    ◈
+                </div>
+
+                <span>
+                    APPLIED POSITION
+                </span>
+
+                <strong id="candidateRole">
+                    Loading...
+                </strong>
+
+            </div>
+
+
+            <!-- SCORE -->
+
+            <div class="info-card">
+
+                <div class="info-icon">
+                    AI
+                </div>
+
+                <span>
+                    RESUME SCORE
+                </span>
+
+                <strong id="resumeScore">
+                    --
+                </strong>
+
+            </div>
+            <!-- RESUME -->
+
+            <div class="info-card resume-card">
+            
+                <div class="info-icon">
+                    📄
+                </div>
+            
+                <span>
+                    MY RESUME
+                </span>
+            
+                <strong>
+                    Resume
+                </strong>
+            
+                <a
+                    id="resumeLink"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="resume-button"
+                >
+                    View Resume
+                    <span>↗</span>
+                </a>
+            
+            </div>
+
+            <!-- INTERVIEW DATE -->
+
+            <div class="info-card">
+
+                <div class="info-icon">
+                    ◷
+                </div>
+
+                <span>
+                    INTERVIEW DATE
+                </span>
+
+                <strong id="interviewDate">
+                    Not scheduled
+                </strong>
+
+            </div>
+
+
+            <!-- INTERVIEW TIME -->
+
+            <div class="info-card">
+
+                <div class="info-icon">
+                    ◴
+                </div>
+
+                <span>
+                    INTERVIEW TIME
+                </span>
+
+                <strong id="interviewTime">
+                    Not scheduled
+                </strong>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- =================================================
+             INTERVIEW
+        ================================================== -->
+
+        <section class="interview-card">
+
+
+            <div class="interview-content">
+
+
+                <div class="card-label">
+                    AI INTERVIEW
+                </div>
+
+
+                <h2>
+                    Ready for your interview?
+                </h2>
+
+
+                <p>
+
+                    Your AI-powered interview will analyze
+                    your technical knowledge, problem-solving
+                    ability and communication skills.
+
+                </p>
+
+
+                <button
+                    id="startInterviewButton"
+                    class="interview-button"
+                    disabled
+                >
+
+                    <span>
+                        Start Interview
+                    </span>
+
+                    <span>
+                        →
+                    </span>
+
+                </button>
+
+
+            </div>
+
+
+            <div class="interview-visual">
+
+                <div class="ai-circle">
+
+                    <span>
+                        AI
+                    </span>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+    <script
+        src="{{ url_for('static', filename='dashboard.js') }}"
+    ></script>
+
+
+</body>
+
+</html>

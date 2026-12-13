@@ -1,0 +1,157 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #080b14;
+    color: white;
+}
+
+.interview-container {
+    min-height: 100vh;
+}
+
+.interview-header {
+    height: 80px;
+    padding: 0 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #202536;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+    background: #ffffff;
+    color: #080b14;
+
+    font-weight: bold;
+}
+
+.brand-name {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.brand-name span {
+    opacity: 0.5;
+}
+
+.question-counter {
+    color: #aeb5c7;
+}
+
+.interview-main {
+    max-width: 900px;
+    margin: auto;
+    padding: 70px 25px;
+    text-align: center;
+}
+
+.ai-section {
+    margin-bottom: 45px;
+}
+
+.ai-circle {
+    width: 120px;
+    height: 120px;
+
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.status {
+    margin-top: 20px;
+    color: #aeb5c7;
+}
+
+.question-card {
+    padding: 40px;
+
+    border: 1px solid #252b3d;
+    border-radius: 20px;
+
+    background: #101522;
+}
+
+.label {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #8992a8;
+    margin-bottom: 20px;
+}
+
+.question-card h1 {
+    font-size: 30px;
+    line-height: 1.5;
+}
+
+.answer-section {
+    margin-top: 45px;
+}
+
+#micStatus {
+    color: #aeb5c7;
+    margin-bottom: 20px;
+}
+
+.wave {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    height: 40px;
+}
+
+.wave span {
+    width: 5px;
+    height: 15px;
+    border-radius: 5px;
+    background: white;
+}
+
+.end-button {
+    margin-top: 50px;
+
+    padding: 13px 28px;
+
+    border: 1px solid #454b5d;
+    border-radius: 10px;
+
+    background: transparent;
+    color: white;
+
+    cursor: pointer;
+}
+
+.end-button:hover {
+    background: #1a1f2d;
+}

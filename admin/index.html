@@ -1,0 +1,465 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Interview Pro - Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="admin-container">
+
+        <!-- ================= SIDEBAR ================= -->
+        <aside class="sidebar">
+
+            <div class="sidebar-brand">
+                <h2>AI Interview Pro</h2>
+                <span>Admin Panel</span>
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="#" class="nav-link active" data-section="dashboard">
+                    <span class="nav-icon">▦</span>
+                    Dashboard
+                </a>
+
+                <a href="#" class="nav-link" data-section="applicants">
+                    <span class="nav-icon">👥</span>
+                    Applicants
+                </a>
+
+                <a href="#" class="nav-link" data-section="interviews">
+                    <span class="nav-icon">🎤</span>
+                    Interviews
+                </a>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <span class="admin-status-dot"></span>
+                Administrator
+            </div>
+
+        </aside>
+
+
+        <!-- ================= MAIN CONTENT ================= -->
+        <main class="main-content">
+
+            <!-- ================= HEADER ================= -->
+            <header class="top-header">
+
+                <div class="header-left">
+                    <h1 id="page-title">Dashboard</h1>
+
+                    <p>
+                        Monitor applicants and AI interview performance.
+                    </p>
+                </div>
+
+                <div class="header-right">
+
+                    <button
+                        id="refresh-btn"
+                        class="btn btn-secondary"
+                        type="button"
+                    >
+                        ↻ Refresh
+                    </button>
+
+                    <button
+                        id="export-excel-btn"
+                        class="btn btn-primary"
+                        type="button"
+                    >
+                        ↓ Export Excel
+                    </button>
+
+                </div>
+
+            </header>
+
+
+            <!-- ================= DASHBOARD ================= -->
+            <section
+                id="dashboard-section"
+                class="page-section active"
+            >
+
+                <!-- STATISTICS -->
+                <div class="stats-grid">
+
+                    <!-- TOTAL APPLICANTS -->
+                    <div class="stat-card">
+
+                        <div class="stat-card-header">
+                            <span>Total Applicants</span>
+                            <span class="stat-icon">👥</span>
+                        </div>
+
+                        <h2 id="total-applicants">0</h2>
+
+                        <p>All registered applicants</p>
+
+                    </div>
+
+
+                    <!-- COMPLETED INTERVIEWS -->
+                    <div class="stat-card">
+
+                        <div class="stat-card-header">
+                            <span>Completed Interviews</span>
+                            <span class="stat-icon">✔</span>
+                        </div>
+
+                        <h2 id="completed-interviews">0</h2>
+
+                        <p>Successfully completed</p>
+
+                    </div>
+
+
+                    <!-- PENDING INTERVIEWS -->
+                    <div class="stat-card">
+
+                        <div class="stat-card-header">
+                            <span>Pending Interviews</span>
+                            <span class="stat-icon">⏳</span>
+                        </div>
+
+                        <h2 id="pending-interviews">0</h2>
+
+                        <p>Awaiting completion</p>
+
+                    </div>
+
+
+                    <!-- AVERAGE SCORE -->
+                    <div class="stat-card">
+
+                        <div class="stat-card-header">
+                            <span>Average Score</span>
+                            <span class="stat-icon">📊</span>
+                        </div>
+
+                        <h2 id="average-score">0%</h2>
+
+                        <p>Average interview performance</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RECENT APPLICANTS -->
+                <div class="content-card">
+
+                    <div class="card-header">
+
+                        <div>
+                            <h2>Recent Applicants</h2>
+
+                            <p>
+                                Recently registered candidates.
+                            </p>
+                        </div>
+
+                        <button
+                            type="button"
+                            class="btn btn-secondary"
+                            data-section-link="applicants"
+                        >
+                            View All
+                        </button>
+
+                    </div>
+
+
+                    <div class="table-container">
+
+                        <table id="recent-applicants-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Applicant</th>
+                                    <th>Application ID</th>
+                                    <th>Email</th>
+                                    <th>Phone</th>
+                                    <th>Status</th>
+                                    <th>Interview</th>
+                                    <th>Score</th>
+                                    <th>Date</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="recent-applicants-body">
+                                <!-- Dynamic applicant data -->
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+
+                    <!-- EMPTY STATE -->
+                    <div
+                        id="dashboard-empty-state"
+                        class="empty-state hidden"
+                    >
+                        <p>No applicant data available.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= ALL APPLICANTS ================= -->
+            <section
+                id="applicants-section"
+                class="page-section"
+            >
+
+                <div class="content-card">
+
+                    <div class="card-header applicants-header">
+
+                        <div>
+                            <h2>All Applicants</h2>
+
+                            <p>
+                                View and manage all applicant records.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- SEARCH & FILTER -->
+                    <div class="table-controls">
+
+                        <div class="search-box">
+
+                            <input
+                                type="search"
+                                id="applicant-search"
+                                placeholder="Search name, email, Application ID..."
+                                autocomplete="off"
+                                aria-label="Search applicants"
+                            >
+
+                        </div>
+
+
+                        <select
+                            id="status-filter"
+                            aria-label="Filter applicants by interview status"
+                        >
+
+                            <option value="all">
+                                All Statuses
+                            </option>
+
+                            <option value="completed">
+                                Completed
+                            </option>
+
+                            <option value="pending">
+                                Pending
+                            </option>
+
+                            <option value="in-progress">
+                                In Progress
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- APPLICANTS TABLE -->
+                    <div class="table-container">
+
+                        <table id="applicants-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Applicant</th>
+                                    <th>Application ID</th>
+                                    <th>Email</th>
+                                    <th>Phone</th>
+                                    <th>Status</th>
+                                    <th>Interview</th>
+                                    <th>Score</th>
+                                    <th>Date</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+
+                            <tbody id="applicants-table-body">
+                                <!-- Applicant records will be loaded here -->
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+
+                    <!-- LOADING -->
+                    <div
+                        id="applicants-loading"
+                        class="loading-state hidden"
+                    >
+                        Loading applicants...
+                    </div>
+
+
+                    <!-- EMPTY -->
+                    <div
+                        id="applicants-empty-state"
+                        class="empty-state hidden"
+                    >
+                        <p>No applicants found.</p>
+                    </div>
+
+
+                    <!-- ERROR -->
+                    <div
+                        id="applicants-error-state"
+                        class="error-state hidden"
+                    >
+
+                        <p>
+                            Unable to load applicant data.
+                        </p>
+
+                        <button
+                            id="retry-btn"
+                            class="btn btn-secondary"
+                            type="button"
+                        >
+                            Try Again
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= INTERVIEWS ================= -->
+            <section
+                id="interviews-section"
+                class="page-section"
+            >
+
+                <div class="content-card">
+
+                    <div class="card-header">
+
+                        <div>
+                            <h2>Interview Records</h2>
+
+                            <p>
+                                Monitor interview completion and candidate performance.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="table-container">
+
+                        <table id="interviews-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Applicant</th>
+                                    <th>Application ID</th>
+                                    <th>Status</th>
+                                    <th>Questions</th>
+                                    <th>Score</th>
+                                    <th>Started At</th>
+                                    <th>Completed At</th>
+                                </tr>
+                            </thead>
+
+
+                            <tbody id="interviews-table-body">
+                                <!-- Interview records will be loaded dynamically -->
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+
+                    <!-- EMPTY STATE -->
+                    <div
+                        id="interviews-empty-state"
+                        class="empty-state hidden"
+                    >
+                        <p>No interview records available.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- ================= APPLICANT DETAILS MODAL ================= -->
+    <div
+        id="applicant-modal"
+        class="modal hidden"
+    >
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h2>Applicant Details</h2>
+
+                <button
+                    id="close-modal-btn"
+                    class="modal-close-btn"
+                    type="button"
+                    aria-label="Close applicant details"
+                >
+                    &times;
+                </button>
+
+            </div>
+
+
+            <div id="applicant-details-content">
+
+                <!-- Full applicant information -->
+                <!-- Interview answers -->
+                <!-- Interview score -->
+                <!-- Application details -->
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script src="script.js"></script>
+
+</body>
+</html>

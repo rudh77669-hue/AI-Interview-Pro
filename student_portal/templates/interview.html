@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Interview Pro | Interview</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='interview.css') }}"
+    >
+</head>
+
+<body>
+
+    <div class="interview-container">
+
+        <header class="interview-header">
+
+            <div class="brand">
+                <div class="brand-icon">AI</div>
+
+                <div class="brand-name">
+                    Interview<span>Pro</span>
+                </div>
+            </div>
+
+            <div class="question-counter">
+                Question <span id="questionNumber">1</span> / 10
+            </div>
+
+        </header>
+
+
+        <main class="interview-main">
+
+            <div class="ai-section">
+
+                <div class="ai-circle">
+                    <span>AI</span>
+                </div>
+
+                <div id="aiStatus" class="status">
+                    AI Interviewer
+                </div>
+
+            </div>
+
+
+            <div class="question-card">
+
+                <div class="label">
+                    INTERVIEW QUESTION
+                </div>
+
+                <h1 id="question">
+                    Preparing your interview...
+                </h1>
+
+            </div>
+
+
+            <div class="answer-section">
+
+                <div id="micStatus">
+                    🎤 Waiting for your response...
+                </div>
+
+                <div class="wave">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+            </div>
+
+
+            <button
+                id="endInterviewButton"
+                class="end-button"
+            >
+                End Interview
+            </button>
+
+        </main>
+
+    </div>
+
+
+    <script
+        src="{{ url_for('static', filename='interview.js') }}"
+    ></script>
+
+</body>
+
+</html>
